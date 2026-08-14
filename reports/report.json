@@ -1,0 +1,62 @@
+[
+    {
+        "element": "Innentuer-1",
+        "rule": "Door Width Check",
+        "status": "FAIL",
+        "details": "Width 780mm is smaller than required 900mm"
+    },
+    {
+        "element": "Innentuer-1",
+        "rule": "FireRating Check",
+        "status": "FAIL",
+        "details": "Missing FireRating property"
+    },
+    {
+        "element": "Innentuer-2",
+        "rule": "Door Width Check",
+        "status": "FAIL",
+        "details": "Width 780mm is smaller than required 900mm"
+    },
+    {
+        "element": "Innentuer-2",
+        "rule": "FireRating Check",
+        "status": "FAIL",
+        "details": "Missing FireRating property"
+    },
+    {
+        "element": "Innentuer-3",
+        "rule": "Door Width Check",
+        "status": "FAIL",
+        "details": "Width 780mm is smaller than required 900mm"
+    },
+    {
+        "element": "Innentuer-3",
+        "rule": "FireRating Check",
+        "status": "FAIL",
+        "details": "Missing FireRating property"
+    },
+    {
+        "element": "Haustuer",
+        "rule": "Door Width Check",
+        "status": "PASS",
+        "details": "Width 1010mm meets requirement"
+    },
+    {
+        "element": "Haustuer",
+        "rule": "FireRating Check",
+        "status": "FAIL",
+        "details": "Missing FireRating property"
+    },
+    {
+        "element": "Terrassentuer",
+        "rule": "Door Width Check",
+        "status": "PASS",
+        "details": "Width 2009mm meets requirement"
+    },
+    {
+        "element": "Terrassentuer",
+        "rule": "FireRating Check",
+        "status": "FAIL",
+        "details": "Missing FireRating property"
+    }
+]

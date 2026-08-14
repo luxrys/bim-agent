@@ -1,0 +1,6 @@
+ifcopenshell
+streamlit
+langchain
+openai
+python-dotenv
+pandas
